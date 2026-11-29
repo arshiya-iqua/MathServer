@@ -34,10 +34,12 @@ Publish the website in the given URL.
 ## PROGRAM :
 
 
+
 ## SERVER SIDE PROCESSING:
 
 
 ## HOMEPAGE:
+<img width="1192" height="737" alt="Screenshot 2026-11-29 182227" src="https://github.com/user-attachments/assets/d6d06770-9b31-4a4a-a0c8-435a9a62e62b" />
 
 
 ## RESULT:
